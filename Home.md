@@ -1,1 +1,2 @@
-CSB
+- CSB https://codesandbox.io/s/github/liuderchi/react-suspense-example/tree/play/1-suspense-intro
+- versions https://www.npmjs.com/package/react
