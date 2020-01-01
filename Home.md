@@ -3,5 +3,5 @@
 
 ---
 
-- youtube https://www.youtube.com/watch?v=Z78qvpyejQc&list=PLN3n1USn4xln7sHUudKJEmMe7gFKtuNww
+- youtube playlist (5) https://www.youtube.com/playlist?list=PLN3n1USn4xln7sHUudKJEmMe7gFKtuNww
 - CSB https://codesandbox.io/s/github/liuderchi/react-suspense-example/tree/play/1-suspense-intro
